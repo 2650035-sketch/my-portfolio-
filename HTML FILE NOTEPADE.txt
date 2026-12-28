@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Learning Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #243b55, #141e30);
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        nav {
+            background-color: #243b55;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 25px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 22px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #243b55;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 6px;
+        }
+
+        h3 {
+            color: #365f91;
+            margin-top: 12px;
+        }
+
+        .highlight {
+            background-color: #fff1b8;
+            padding: 12px;
+            border-left: 5px solid orange;
+            margin: 12px 0;
+            border-radius: 5px;
+        }
+
+        ul, ol {
+            margin-left: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+        th, td {
+            border: 1px solid #777;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #243b55;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #edf3f8;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 9px;
+            margin: 5px 0 12px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"],
+        input[type="color"],
+        input[type="range"],
+        input[type="file"] {
+            width: auto;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        .choice {
+            display: inline-block;
+            margin-right: 15px;
+        }
+
+        button {
+            background-color: #243b55;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #365f91;
+        }
+
+        footer {
+            background-color: #141e30;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 25px;
+        }
+
+        video, audio, svg {
+            max-width: 100%;
+        }
+
+        svg {
+            height: auto;
+        }
+
+        .media-image {
+            width: 450px;
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            th, td {
+                padding: 7px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Student Learning Profile</h1>
+    <p>Learning Today, Leading Tomorrow!</p>
+    <p>Welcome to My Personal Learning Website</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#about">About Me</a>
+    <a href="#interests">Interests</a>
+    <a href="#timetable">Timetable</a>
+    <a href="#registration">Registration</a>
+    <a href="#media">Media</a>
+</nav>
+
+<div class="container">
+
+    <!-- ABOUT ME -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <h3>Personal Introduction</h3>
+
+        <p>Hello! My name is <b>Areeba Farooq</b>.</p>
+
+        <p>I am a student at
+            <b>Air University, Bahu Campus</b>.
+        </p>
+
+        <p>I am learning HTML and Web Development in my AICT Lab.</p>
+
+        <div class="highlight">
+            <b>My Goal:</b> To improve my computer skills and become
+            successful in the field of technology.
+        </div>
+
+        <h3>Education</h3>
+
+        <p>
+            I am studying Computer Science and learning different
+            subjects related to information technology.
+        </p>
+
+        <h3>My Hobbies</h3>
+
+        <ul>
+            <li>Reading Books</li>
+            <li>Watching Movies</li>
+            <li>Learning Programming</li>
+            <li>Exploring New Technologies</li>
+        </ul>
+
+        <h3>Favourite Subject</h3>
+
+        <p>
+            My favourite subject is <b>Computer Science</b> because
+            it helps me understand technology and programming.
+        </p>
+
+        <h3>Future Goals</h3>
+
+        <ol>
+            <li>Improve my programming skills.</li>
+            <li>Learn advanced web development.</li>
+            <li>Build creative websites.</li>
+            <li>Become a successful IT professional.</li>
+        </ol>
+
+        <p>
+            Useful Learning Website:
+            <a href="https://www.w3schools.com/"
+               target="_blank"
+               rel="noopener noreferrer">W3Schools</a>
+        </p>
+
+    </section>
+
+    <!-- LEARNING INTERESTS -->
+    <section id="interests">
+
+        <h2>My Learning Interests</h2>
+
+        <p>I am interested in learning the following technologies:</p>
+
+        <h3>My Main Interests</h3>
+
+        <ol>
+            <li>Web Development</li>
+            <li>Cybersecurity</li>
+            <li>Artificial Intelligence</li>
+            <li>Programming</li>
+        </ol>
+
+        <h3>Skills I Want to Learn</h3>
+
+        <ul>
+            <li>HTML and CSS</li>
+            <li>JavaScript</li>
+            <li>C++ Programming</li>
+            <li>Database Management</li>
+            <li>Networking</li>
+        </ul>
+
+        <div class="highlight">
+            I believe that learning new skills every day helps
+            students achieve their goals.
+        </div>
+
+    </section>
+
+    <!-- WEEKLY TIMETABLE -->
+    <section id="timetable">
+
+        <h2>My Weekly Study Timetable</h2>
+
+        <table>
+            <caption><b>My Class Schedule</b></caption>
+
+            <tr>
+                <th>Day</th>
+                <th>Subject</th>
+                <th>Time</th>
+            </tr>
+
+            <tr>
+                <td>Monday</td>
+                <td>Computer Science</td>
+                <td>09:00 - 10:30</td>
+            </tr>
+
+            <tr>
+                <td>Tuesday</td>
+                <td>English</td>
+                <td>10:30 - 12:00</td>
+            </tr>
+
+            <tr>
+                <td>Wednesday</td>
+                <td>Web Development</td>
+                <td>09:00 - 12:00</td>
+            </tr>
+
+            <tr>
+                <td>Thursday</td>
+                <td colspan="2">Self Study</td>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+                <td colspan="2">Self Study</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- STUDENT REGISTRATION FORM -->
+    <section id="registration">
+
+        <h2>Student Registration Form</h2>
+
+        <p>Please fill in the following information:</p>
+
+        <form id="regform" action="#" method="post"
+              enctype="multipart/form-data">
+
+            <h3>Personal Information</h3>
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname"
+                   maxlength="40" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"
+                   minlength="6" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone"
+                   pattern="[0-9]{11}"
+                   placeholder="11 digit number">
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age"
+                   min="16" max="60">
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+
+            <label>Gender:</label><br>
+
+            <span class="choice">
+                <input type="radio" id="male" name="gender"
+                       value="Male">
+                <label for="male">Male</label>
+            </span>
+
+            <span class="choice">
+                <input type="radio" id="female" name="gender"
+                       value="Female">
+                <label for="female">Female</label>
+            </span>
+
+            <h3>Academic Information</h3>
+
+            <label for="institute">Institute:</label>
+            <input type="text" id="institute"
+                   value="Air University, Bahu Campus" readonly>
+
+            <label for="studentid">Student ID:</label>
+            <input type="text" id="studentid"
+                   value="Assigned later" disabled>
+
+            <label for="program">Program:</label>
+
+            <select id="program" name="program" required>
+                <option value="">Select Program</option>
+                <option>Computer Science</option>
+                <option>Cyber Security</option>
+                <option>Artificial Intelligence</option>
+            </select>
+
+            <label for="city">City:</label>
+
+            <input list="cities" id="city" name="city">
+
+            <datalist id="cities">
+                <option value="Abbottabad">
+                <option value="Multan">
+                <option value="Lahore">
+                <option value="Faisalabad">
+            </datalist>
+
+            <label>Interests:</label><br>
+
+            <span class="choice">
+                <input type="checkbox" id="web"
+                       name="interest" value="Web Development">
+                <label for="web">Web Development</label>
+            </span>
+
+            <span class="choice">
+                <input type="checkbox" id="database"
+                       name="interest" value="Database">
+                <label for="database">Database</label>
+            </span>
+
+            <span class="choice">
+                <input type="checkbox" id="networking"
+                       name="interest" value="Networking">
+                <label for="networking">Networking</label>
+            </span>
+
+            <br><br>
+
+            <label for="color">Favourite Colour:</label>
+            <input type="color" id="color" name="color">
+
+            <label for="skills">HTML Skills (1-10):</label>
+            <input type="range" id="skills" name="skills"
+                   min="1" max="10" value="5">
+
+            <label for="photo">Upload Your Photo:</label>
+            <input type="file" id="photo" name="photo"
+                   accept="image/*">
+
+            <label for="comments">Comments:</label>
+            <textarea id="comments" name="comments" rows="4"
+                      placeholder="Write your comments here"></textarea>
+
+            <label for="referred">Referred By:</label>
+            <input type="text" id="referred" name="referred">
+
+            <br>
+
+            <button type="submit">Register</button>
+
+            <button type="button" onclick="window.print()">
+                Preview / Print
+            </button>
+
+            <button type="reset">Clear Form</button>
+
+        </form>
+
+    </section>
+
+    <!-- SVG ILLUSTRATION -->
+    <section>
+
+        <h2>My Learning Illustration</h2>
+
+        <p>Education is the key to success!</p>
+
+        <svg width="300" height="180" viewBox="0 0 300 180"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <rect x="10" y="10" width="280" height="160"
+                  rx="15" fill="#e6f2ff"/>
+
+            <rect x="75" y="45" width="150" height="90"
+                  rx="8" fill="#243b55"/>
+
+            <rect x="85" y="55" width="130" height="70"
+                  fill="#bde0fe"/>
+
+            <circle cx="150" cy="90" r="20"
+                    fill="#ffd166"/>
+
+            <path d="M115 135 L185 135 L200 150 L100 150 Z"
+                  fill="#365f91"/>
+
+            <text x="150" y="30" text-anchor="middle"
+                  font-size="15" fill="#243b55">
+                Keep Learning!
+            </text>
+
+        </svg>
+
+    </section>
+
+    <!-- IMAGE, AUDIO AND VIDEO -->
+    <section id="media">
+
+        <h2>Learning Media</h2>
+
+        <!-- IMAGE -->
+        <h3>My Image</h3>
+        <p>View the image below:</p>
+
+        <img
+            class="media-image"
+            src="https://images.unsplash.com/photo-1753613648131-f8189bf05bcf?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+            alt="Learning and education">
+
+        <!-- AUDIO -->
+        <h3>My Audio</h3>
+        <p>Listen to the audio below:</p>
+
+        <audio controls>
+            <source
+                src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
+                type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <!-- VIDEO -->
+        <h3>My Video</h3>
+        <p>Watch the video below:</p>
+
+        <video width="450" controls>
+            <source
+                src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+        <p>
+            <small>
+                Image: Unsplash.
+                Audio and video: Mozilla MDN CC0 sample media.
+            </small>
+        </p>
+
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Student Learning Profile</p>
+    <p>Designed by Areeba Farooq | Air University, Bahu Campus</p>
+</footer>
+
+</body>
+</html>
